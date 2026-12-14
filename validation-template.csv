@@ -1,0 +1,5 @@
+﻿test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,1,1,PASS,"Manual logic evaluation
+"
+T02,Missing or empty input,0,0,NOT TESTED,Synthetic test case – not tested
+T03,Constraint violation,0,0,NOT TESTED,Synthetic test case – not tested
